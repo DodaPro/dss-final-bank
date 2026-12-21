@@ -230,6 +230,13 @@
         >
           مقالي (10)
         </button>
+        <button
+          onclick="switchTab('fp')"
+          id="tab-fp"
+          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          البصمة (0)
+        </button>
       </div>
     </nav>
 
@@ -240,6 +247,22 @@
       </section>
 
       <section id="content-tf" class="tab-content hidden">
+        <div class="mb-5 rounded-2xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-900/20 p-4 sm:p-5">
+          <h3 class="font-extrabold text-sm sm:text-base text-amber-900 dark:text-amber-200 mb-2">
+            🎯 بصمة الصح والغلط
+          </h3>
+          <p class="text-xs sm:text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
+            في البنك ١٣ سؤال صح وغلط: <b>٩ صح</b> و <b>٤ غلط</b> — يعني الأقل تكرارًا هو
+            <b>الغلط</b>. فالقاعدة: الأصل إن الإجابة <b>صح</b>، إلا لو شفت الكلمة
+            المفتاحية (معلّمة أصفر تحت) فيبقى <b>غلط</b>.
+          </p>
+          <ul class="mt-2 space-y-1 text-xs sm:text-sm text-amber-900 dark:text-amber-200 list-disc pr-5">
+            <li><mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">never</mark> — Forecasting models are never used to forecast sales.</li>
+            <li><mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">changes one variable repeatedly</mark> — ده تعريف sensitivity مش goal-seeking.</li>
+            <li><mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">more difficult</mark> — الـinterface بيخلي التعامل أسهل مش أصعب.</li>
+            <li><mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">All DSS users must view … in the same format</mark> — كل واحد بيشوف بالشكل اللي يريحه.</li>
+          </ul>
+        </div>
         <div
           id="tf-container"
           class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6"
@@ -262,6 +285,28 @@
         <div id="essay-container" class="space-y-6"></div>
       </section>
 
+
+      <section id="content-fp" class="tab-content hidden">
+        <div class="mb-5 rounded-2xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-900/20 p-4 sm:p-5">
+          <h3 class="font-extrabold text-sm sm:text-base text-amber-900 dark:text-amber-200 mb-2">
+            🎯 إيه هي «البصمة»؟
+          </h3>
+          <p class="text-xs sm:text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
+            كل سؤال من الـ٧٠ اختياري محلَّل، وطالع منه <b>الكلمة المفتاحية</b> اللي لو
+            قريتها في الامتحان تعرف الإجابة على طول. الكلمة معلّمة
+            <mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">أصفر</mark>
+            في السؤال، وتحتها الإجابة مباشرة. الأسئلة اللي كلمتها المفتاحية واحدة في ليست
+            واحدة، والليستات مرتّبة ورا بعض بترتيب المادة — من التنبؤ لحد التحليل
+            الستاتيك والديناميك.
+          </p>
+          <p class="mt-2 text-xs sm:text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
+            <b>قاعدة التريك الكبيرة:</b> لو لقيت
+            <mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">All of the above</mark>
+            في الاختيارات، هي الإجابة (جت في ٥ أسئلة: ٢٦، ٢٧، ٤١، ٥١، ٦٨).
+          </p>
+        </div>
+        <div id="fp-container" class="space-y-4 sm:space-y-6"></div>
+      </section>
 
       <section id="content-review" class="tab-content hidden">
       </section>
@@ -1728,7 +1773,8 @@
     "hint": "كلمة never غلط — forecasting بيتستخدم في توقع المبيعات.",
     "h": "False: forecasting IS used to forecast sales.",
     "lec": "",
-    "ar": "موديلات التنبؤ عمرها ما بتستخدم للتنبؤ بالمبيعات."
+    "ar": "موديلات التنبؤ عمرها ما بتستخدم للتنبؤ بالمبيعات.",
+    "kw": "never"
   },
   {
     "q": "Goal-seeking analysis is another name for backward sensitivity analysis.",
@@ -1744,7 +1790,8 @@
     "hint": "Goal-seeking مش بيغيّر متغير واحد كل مرة — ده تعريف sensitivity.",
     "h": "False: goal-seeking sets a target and changes other variables until it is reached.",
     "lec": "",
-    "ar": "تحليل الوصول للهدف (goal-seeking) بيغير متغير واحد بشكل متكرر عشان يشوف تأثيره على المتغيرات التانية."
+    "ar": "تحليل الوصول للهدف (goal-seeking) بيغير متغير واحد بشكل متكرر عشان يشوف تأثيره على المتغيرات التانية.",
+    "kw": "changes one variable repeatedly"
   },
   {
     "q": "Goal-seeking analysis sets a target value and changes other variables until the target is achieved.",
@@ -1768,7 +1815,8 @@
     "hint": "الواجهة بتسهّل التعامل مش بتصعّبه.",
     "h": "False: the DSS user interface makes interaction easier, not more difficult.",
     "lec": "",
-    "ar": "واجهة مستخدم نظام دعم القرار بتخلي التفاعل بين النظام ومستخدميه أصعب."
+    "ar": "واجهة مستخدم نظام دعم القرار بتخلي التفاعل بين النظام ومستخدميه أصعب.",
+    "kw": "more difficult"
   },
   {
     "q": "A DSS user interface can display results using text, tables, charts, and graphics.",
@@ -1784,7 +1832,8 @@
     "hint": "مش كل المستخدمين لازم نفس الشكل — الواجهة بتتظبط حسب المستخدم.",
     "h": "False: users can view results in different formats.",
     "lec": "",
-    "ar": "كل مستخدمي نظام دعم القرار لازم يشوفوا النتايج التحليلية بنفس الشكل."
+    "ar": "كل مستخدمي نظام دعم القرار لازم يشوفوا النتايج التحليلية بنفس الشكل.",
+    "kw": "All DSS users must view analytical results in the same format"
   },
   {
     "q": "A manager may prefer to view comparative sales data in tabular form.",
@@ -1814,76 +1863,714 @@
 
       const essayData = [
   {
-    "q": "WRITE Benefits of DSS",
-    "s": "Improves personal efficiency<br>• Speed up the process of decision making<br>• Increases organizational control<br>• Encourages exploration and discovery on the part of the decision maker<br>• Speeds up problem solving in an organization<br>• Facilitates interpersonal communication<br>• Promotes learning or training<br>• Generates new evidence in support of a decision<br>• Creates a competitive advantage over competition<br>• Reveals new approaches to thinking about the problem space<br>• Helps automate managerial processes",
+    "q": "what is Component of DSS",
+    "s": "Database, software system and user interface",
     "exp": "",
-    "ar": "اكتب (WRITE) فوائد نظام دعم القرار (DSS)",
-    "sar": "بيحسّن الكفاءة الشخصية<br>• بيسرّع عملية اتخاذ القرار<br>• بيزود التحكم التنظيمي<br>• بيشجع الاستكشاف والاكتشاف من جانب متخذ القرار<br>• بيسرّع حل المشاكل في المؤسسة<br>• بيسهّل التواصل بين الأفراد<br>• بيشجع التعلم أو التدريب<br>• بيطلع أدلة جديدة بتدعم القرار<br>• بيخلق ميزة تنافسية على المنافسين<br>• بيكشف مداخل جديدة للتفكير في المشكلة<br>• بيساعد في أتمتة العمليات الإدارية"
-  },
-  {
-    "q": "MENTION Advantages of Decision Support Systems (DSS)",
-    "s": "Time savings.<br>Enhance effectiveness.<br>Improve interpersonal communication.<br>Competitive advantage.<br>Cost reduction.<br>Increase decision maker satisfaction.<br>Promote learning.<br>Increase organizational control.",
-    "exp": "",
-    "ar": "اذكر (MENTION) مميزات نظم دعم القرار (DSS)",
-    "sar": "توفير الوقت.<br>زيادة الفاعلية.<br>تحسين التواصل بين الأفراد.<br>ميزة تنافسية.<br>تقليل التكلفة.<br>زيادة رضا متخذ القرار.<br>تشجيع التعلم.<br>زيادة التحكم التنظيمي."
-  },
-  {
-    "q": "MENTION Disadvantages of Decision Support Systems (DSS)",
-    "s": "Monetary cost.<br>Overemphasize decision making.<br>Assumption of relevance.<br>Transfer of power.<br>Unanticipated effects.<br>Obscuring responsibility.<br>False belief in objectivity.<br>Status reduction.<br>Information overload.",
-    "exp": "",
-    "ar": "اذكر (MENTION) عيوب نظم دعم القرار (DSS)",
-    "sar": "التكلفة المالية.<br>المبالغة في التركيز على اتخاذ القرار.<br>افتراض الملاءمة (assumption of relevance).<br>انتقال السلطة.<br>آثار غير متوقعة.<br>تعتيم المسؤولية.<br>الاعتقاد الخاطئ بالموضوعية.<br>انخفاض المكانة (status reduction).<br>الحمل الزائد من المعلومات (information overload)."
+    "ar": "إيه مكونات نظام دعم القرار (DSS)؟",
+    "sar": "قاعدة البيانات (database)، ونظام السوفتوير (software system)، وواجهة المستخدم (user interface).",
+    "p": [
+      "Database",
+      "Software system",
+      "User interface"
+    ]
   },
   {
     "q": "Mention desirable characteristics of DSS",
     "s": "Should aid the decision-maker in decision-making.<br>Should be able to address semi/un-structured decision-making situations.<br>Should support decision-makers particularly at tactical/strategic levels.<br>Should be able to create general-purpose models, simulation capabilities and other analytical tools available to decision-maker.<br>Should enable users to use DSS without assistance from MIS/technical professionals.<br>Should be readily adapted to meet information requirement for any decision environment.",
     "exp": "",
     "ar": "اذكر الخصائص المرغوبة في نظم دعم القرار (DSS)",
-    "sar": "لازم تساعد متخذ القرار في اتخاذ قراره.<br>لازم تتعامل مع مواقف قرار شبه منظمة أو غير منظمة.<br>لازم تدعم متخذي القرار خصوصاً على المستوى التكتيكي والاستراتيجي.<br>لازم تكون قادرة تعمل موديلات عامة الغرض وقدرات محاكاة وأدوات تحليلية تانية متاحة لمتخذ القرار.<br>لازم تمكن المستخدمين من استخدام النظام من غير مساعدة متخصصي نظم المعلومات (MIS) أو الفنيين.<br>لازم تتكيف بسهولة مع متطلبات المعلومات لأي بيئة قرار."
+    "sar": "لازم تساعد متخذ القرار في اتخاذ قراره.<br>لازم تتعامل مع مواقف قرار شبه منظمة أو غير منظمة.<br>لازم تدعم متخذي القرار خصوصاً على المستوى التكتيكي والاستراتيجي.<br>لازم تكون قادرة تعمل موديلات عامة الغرض وقدرات محاكاة وأدوات تحليلية تانية متاحة لمتخذ القرار.<br>لازم تمكن المستخدمين من استخدام النظام من غير مساعدة متخصصي نظم المعلومات (MIS) أو الفنيين.<br>لازم تتكيف بسهولة مع متطلبات المعلومات لأي بيئة قرار.",
+    "p": [
+      "Aid the decision-maker in decision making",
+      "Address semi-structured / unstructured situations",
+      "Support tactical and strategic levels",
+      "General-purpose models and simulation tools",
+      "Usable without MIS / technical help"
+    ]
   },
   {
-    "q": "what is Component of DSS",
-    "s": "Database, software system and user interface",
+    "q": "WRITE Benefits of DSS",
+    "s": "Improves personal efficiency<br>• Speed up the process of decision making<br>• Increases organizational control<br>• Encourages exploration and discovery on the part of the decision maker<br>• Speeds up problem solving in an organization<br>• Facilitates interpersonal communication<br>• Promotes learning or training<br>• Generates new evidence in support of a decision<br>• Creates a competitive advantage over competition<br>• Reveals new approaches to thinking about the problem space<br>• Helps automate managerial processes",
     "exp": "",
-    "ar": "إيه مكونات نظام دعم القرار (DSS)؟",
-    "sar": "قاعدة البيانات (database)، ونظام السوفتوير (software system)، وواجهة المستخدم (user interface)."
+    "ar": "اكتب (WRITE) فوائد نظام دعم القرار (DSS)",
+    "sar": "بيحسّن الكفاءة الشخصية<br>• بيسرّع عملية اتخاذ القرار<br>• بيزود التحكم التنظيمي<br>• بيشجع الاستكشاف والاكتشاف من جانب متخذ القرار<br>• بيسرّع حل المشاكل في المؤسسة<br>• بيسهّل التواصل بين الأفراد<br>• بيشجع التعلم أو التدريب<br>• بيطلع أدلة جديدة بتدعم القرار<br>• بيخلق ميزة تنافسية على المنافسين<br>• بيكشف مداخل جديدة للتفكير في المشكلة<br>• بيساعد في أتمتة العمليات الإدارية",
+    "p": [
+      "Improves personal efficiency",
+      "Speeds up decision making",
+      "Increases organizational control",
+      "Speeds up problem solving",
+      "Creates a competitive advantage"
+    ]
+  },
+  {
+    "q": "MENTION Advantages of Decision Support Systems (DSS)",
+    "s": "Time savings.<br>Enhance effectiveness.<br>Improve interpersonal communication.<br>Competitive advantage.<br>Cost reduction.<br>Increase decision maker satisfaction.<br>Promote learning.<br>Increase organizational control.",
+    "exp": "",
+    "ar": "اذكر (MENTION) مميزات نظم دعم القرار (DSS)",
+    "sar": "توفير الوقت.<br>زيادة الفاعلية.<br>تحسين التواصل بين الأفراد.<br>ميزة تنافسية.<br>تقليل التكلفة.<br>زيادة رضا متخذ القرار.<br>تشجيع التعلم.<br>زيادة التحكم التنظيمي.",
+    "p": [
+      "Time savings",
+      "Enhance effectiveness",
+      "Cost reduction",
+      "Competitive advantage",
+      "Promote learning"
+    ]
+  },
+  {
+    "q": "MENTION Disadvantages of Decision Support Systems (DSS)",
+    "s": "Monetary cost.<br>Overemphasize decision making.<br>Assumption of relevance.<br>Transfer of power.<br>Unanticipated effects.<br>Obscuring responsibility.<br>False belief in objectivity.<br>Status reduction.<br>Information overload.",
+    "exp": "",
+    "ar": "اذكر (MENTION) عيوب نظم دعم القرار (DSS)",
+    "sar": "التكلفة المالية.<br>المبالغة في التركيز على اتخاذ القرار.<br>افتراض الملاءمة (assumption of relevance).<br>انتقال السلطة.<br>آثار غير متوقعة.<br>تعتيم المسؤولية.<br>الاعتقاد الخاطئ بالموضوعية.<br>انخفاض المكانة (status reduction).<br>الحمل الزائد من المعلومات (information overload).",
+    "p": [
+      "Monetary cost",
+      "Transfer of power",
+      "Obscuring responsibility",
+      "Unanticipated effects",
+      "Information overload"
+    ]
   },
   {
     "q": "Mention important steps of DSS making",
     "s": "a. Identification of the Purpose of the Decision<br>b. Information Gathering<br>c. Principles for Judging the Alternatives<br>d. Brainstorm and Analyze the Choices<br>e. Evaluation of Alternatives<br>f. Select the Best Alternative<br>g. Execute the decision<br>h. Evaluate the Results",
     "exp": "",
     "ar": "اذكر الخطوات المهمة في اتخاذ القرار بنظام دعم القرار",
-    "sar": "أ. تحديد الغرض من القرار<br>ب. جمع المعلومات<br>ج. مبادئ الحكم على البدايل<br>د. العصف الذهني وتحليل الاختيارات<br>هـ. تقييم البدايل<br>و. اختيار أفضل بديل<br>ز. تنفيذ القرار<br>ح. تقييم النتايج"
+    "sar": "أ. تحديد الغرض من القرار<br>ب. جمع المعلومات<br>ج. مبادئ الحكم على البدايل<br>د. العصف الذهني وتحليل الاختيارات<br>هـ. تقييم البدايل<br>و. اختيار أفضل بديل<br>ز. تنفيذ القرار<br>ح. تقييم النتايج",
+    "p": [
+      "Identify the purpose of the decision",
+      "Gather information",
+      "Set principles for judging alternatives",
+      "Select the best alternative",
+      "Execute the decision and evaluate the results"
+    ]
   },
   {
     "q": "Mention solving  of issues that faced DSS",
     "s": "§ Identifying clear agendas<br>§ Brainstorming with team members<br>§ Communicating the expectations clearly to the programmers<br>§ Educating yourself about various technologies used in DSS development<br>§ Trying to reach at a common platform with the developers",
     "exp": "من محاضرة Development of DSS: «Most of these issues can be resolved by: identifying clear agendas; brainstorming with team members; communicating the expectations clearly to the programmers; educating yourself about various technologies used in DSS development; trying to reach at a common platform with the developers.»",
     "ar": "اذكر حلول المشاكل اللي واجهت نظم دعم القرار",
-    "sar": "§ تحديد أجندات واضحة<br>§ العصف الذهني مع أعضاء الفريق<br>§ توصيل التوقعات بوضوح للمبرمجين<br>§ تعليم نفسك التقنيات المختلفة المستخدمة في تطوير نظم دعم القرار<br>§ محاولة الوصول لمنصة مشتركة مع المطورين"
+    "sar": "§ تحديد أجندات واضحة<br>§ العصف الذهني مع أعضاء الفريق<br>§ توصيل التوقعات بوضوح للمبرمجين<br>§ تعليم نفسك التقنيات المختلفة المستخدمة في تطوير نظم دعم القرار<br>§ محاولة الوصول لمنصة مشتركة مع المطورين",
+    "p": [
+      "Identify clear agendas",
+      "Brainstorm with team members",
+      "Communicate expectations clearly to programmers",
+      "Educate yourself about DSS technologies",
+      "Reach a common platform with developers"
+    ]
   },
   {
     "q": "Mention The systems development life cycle (SDLC) approach steps",
     "s": "Confirm user requirements;<br>Systems analysis;<br>System design;<br>Programming;<br>Testing;<br>Implementation; and<br>Use and Evaluation",
     "exp": "من محاضرة Development of DSS: «The systems development life cycle (SDLC) approach is based on a series of formal steps» — وفيه كمان approachين تانيين: rapid prototyping و end-user approach.",
     "ar": "اذكر خطوات منهج دورة حياة تطوير النظم (SDLC)",
-    "sar": "تأكيد متطلبات المستخدم؛<br>تحليل النظم (systems analysis)؛<br>تصميم النظام (system design)؛<br>البرمجة (programming)؛<br>الاختبار (testing)؛<br>التنفيذ (implementation)؛<br>الاستخدام والتقييم."
+    "sar": "تأكيد متطلبات المستخدم؛<br>تحليل النظم (systems analysis)؛<br>تصميم النظام (system design)؛<br>البرمجة (programming)؛<br>الاختبار (testing)؛<br>التنفيذ (implementation)؛<br>الاستخدام والتقييم.",
+    "p": [
+      "Confirm user requirements",
+      "Systems analysis",
+      "System design",
+      "Programming and testing",
+      "Implementation, use and evaluation"
+    ]
   },
   {
     "q": "A modern DBMS has the following characteristics –mention them",
     "s": "a. Real-world entity<br>b. Relation-based tables<br>c. Isolation of data and application<br>d. Less redundancy<br>e. Consistency<br>f. Query Language<br>g. ACID Properties<br>h. Multiuser and Concurrent Access<br>i. Multiple views<br>j. security",
     "exp": "من محاضرة Data Management System: «A modern DBMS has the following characteristics» — وبتشرح كل خاصية: real-world entity، relation-based tables، isolation of data and application، less redundancy (normalization)، consistency، query language، ACID، multiuser، multiple views، security.",
     "ar": "نظام إدارة قواعد البيانات الحديث (modern DBMS) عنده الخصائص التالية — اذكرها",
-    "sar": "أ. كيان من العالم الحقيقي (real-world entity)<br>ب. جداول قائمة على العلاقات (relation-based tables)<br>ج. فصل البيانات عن التطبيق<br>د. تكرار أقل (less redundancy)<br>هـ. الاتساق (consistency)<br>و. لغة استعلام (query language)<br>ز. خصائص ACID<br>ح. تعدد المستخدمين والوصول المتزامن<br>ط. عدة واجهات عرض (multiple views)<br>ي. الأمان (security)"
+    "sar": "أ. كيان من العالم الحقيقي (real-world entity)<br>ب. جداول قائمة على العلاقات (relation-based tables)<br>ج. فصل البيانات عن التطبيق<br>د. تكرار أقل (less redundancy)<br>هـ. الاتساق (consistency)<br>و. لغة استعلام (query language)<br>ز. خصائص ACID<br>ح. تعدد المستخدمين والوصول المتزامن<br>ط. عدة واجهات عرض (multiple views)<br>ي. الأمان (security)",
+    "p": [
+      "Real-world entity",
+      "Relation-based tables",
+      "Less redundancy and consistency",
+      "Query language",
+      "ACID properties"
+    ]
   },
   {
     "q": "A linear programming situation consists of six elements, mention them",
     "s": "1. Decision variables, the value of which we try to find by applying the model .<br>2. Objective function, a mathematical expression showing linear relationship between the goal and decision variables<br>3. Coefficients of objective function, the variables that express the pace at which the value of the objective function alters (increases or decreases) when the values are included in the equation<br>4. Constraints, the linear inequalities reflecting the fact that the resources are limited<br>5. I/O (Input-Output) Coefficients, the coefficients of constraints which indicate the pace at which a given resource is utilized/depleted<br>6. Capacities, which express the minimum resources needed",
     "exp": "موقف البرمجة الخطية بيتكون من 6 عناصر، وده اللي أسئلة الاختياري بتسأل عليه عنصر عنصر (من 33 لـ40).",
     "ar": "موقف البرمجة الخطية (linear programming) بيتكون من ستة عناصر، اذكرها",
-    "sar": "1. متغيرات القرار (decision variables): القيم اللي بنحاول نلاقيها بتطبيق الموديل.<br>2. دالة الهدف (objective function): تعبير رياضي بيوضح علاقة خطية بين الهدف ومتغيرات القرار.<br>3. معاملات دالة الهدف: المتغيرات اللي بتوضح معدل تغير قيمة دالة الهدف (زيادة أو نقص) لما القيم تدخل في المعادلة.<br>4. القيود (constraints): متباينات خطية بتعكس إن الموارد محدودة.<br>5. معاملات المدخلات والمخرجات (I/O coefficients): معاملات القيود اللي بتوضح معدل استخدام أو استهلاك مورد معين.<br>6. الطاقات (capacities): الحد الأدنى من الموارد المطلوبة."
+    "sar": "1. متغيرات القرار (decision variables): القيم اللي بنحاول نلاقيها بتطبيق الموديل.<br>2. دالة الهدف (objective function): تعبير رياضي بيوضح علاقة خطية بين الهدف ومتغيرات القرار.<br>3. معاملات دالة الهدف: المتغيرات اللي بتوضح معدل تغير قيمة دالة الهدف (زيادة أو نقص) لما القيم تدخل في المعادلة.<br>4. القيود (constraints): متباينات خطية بتعكس إن الموارد محدودة.<br>5. معاملات المدخلات والمخرجات (I/O coefficients): معاملات القيود اللي بتوضح معدل استخدام أو استهلاك مورد معين.<br>6. الطاقات (capacities): الحد الأدنى من الموارد المطلوبة.",
+    "p": [
+      "Decision variables",
+      "Objective function",
+      "Coefficients of objective function",
+      "Constraints",
+      "I/O coefficients",
+      "Capacities"
+    ]
   }
-]
+];
+
+      const fpData = [
+  {
+    "kw": "main purpose",
+    "note": "الهدف الأساسي من موديلات التنبؤ = التنبؤ بقيم المتغيرات المترابطة في المستقبل.",
+    "items": [
+      {
+        "i": 0,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "integral part",
+    "note": "أي حاجة بتتقال عليها <bdi dir=\"ltr\">integral part</bdi> → <bdi dir=\"ltr\">DSS</bdi>.",
+    "items": [
+      {
+        "i": 1,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "How many main types",
+    "note": "سؤال عدد عن أنواع التنبؤ → <bdi dir=\"ltr\">Two</bdi> (اتنين بس، مش تلاتة).",
+    "items": [
+      {
+        "i": 2,
+        "t": [
+          "اختيارات قصيرة",
+          "تريك"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Short-run",
+    "note": "<bdi dir=\"ltr\">Short-run</bdi> → <bdi dir=\"ltr\">deterministic models</bdi>.",
+    "items": [
+      {
+        "i": 3,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Long-run",
+    "note": "<bdi dir=\"ltr\">Long-run</bdi> → <bdi dir=\"ltr\">long-term investment and planning decisions</bdi>.",
+    "items": [
+      {
+        "i": 4,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "ambiguity",
+    "note": "الغموض في التنبؤ سببه إن عوامل القرار <bdi dir=\"ltr\">uncontrollable and dynamic</bdi>.",
+    "items": [
+      {
+        "i": 5,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "two factors",
+    "note": "<bdi dir=\"ltr\">near-perfect predictions</bdi> = <bdi dir=\"ltr\">data accuracy</bdi> + <bdi dir=\"ltr\">time taken</bdi>.",
+    "items": [
+      {
+        "i": 6,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Naïve Exploration",
+    "note": "أبسط طريقة تنبؤ، دقتها محدودة، وبتتنفذ على <bdi dir=\"ltr\">spreadsheet</bdi>.",
+    "items": [
+      {
+        "i": 7,
+        "t": []
+      },
+      {
+        "i": 8,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 9,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Judgment Methods",
+    "note": "آراء الخبراء (<bdi dir=\"ltr\">subjective)</bdi>، للمدى الطويل، والبيئة الخارجية ليها دور حاسم.",
+    "items": [
+      {
+        "i": 10,
+        "t": []
+      },
+      {
+        "i": 11,
+        "t": []
+      },
+      {
+        "i": 12,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 13,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Moving Average",
+    "note": "للمدى القصير، مبنية على قيم تاريخية، ورخيصة وسهلة الاستخدام.",
+    "items": [
+      {
+        "i": 14,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 15,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 16,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Exponential Smoothing",
+    "note": "قصير المدى، تعديل رياضي للبيانات، وبتمثّل افتراضات متخذ القرار.",
+    "items": [
+      {
+        "i": 17,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 18,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 19,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Time Series Extrapolation",
+    "note": "فترات زمنية متتالية، ومعرفة الماضي بتفسّر سلوك المستقبل.",
+    "items": [
+      {
+        "i": 20,
+        "t": []
+      },
+      {
+        "i": 21,
+        "t": [
+          "سؤال طويل"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Regression and Econometric",
+    "note": "انحدار خطي ومتعدد، علاقة سبب ونتيجة، أقوى وأعقد، ونتايجها أدق.",
+    "items": [
+      {
+        "i": 22,
+        "t": []
+      },
+      {
+        "i": 23,
+        "t": []
+      },
+      {
+        "i": 24,
+        "t": [
+          "تريك"
+        ]
+      },
+      {
+        "i": 25,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Network and Optimization",
+    "note": "تطبيقاتها كتير (<bdi dir=\"ltr\">All of the above)</bdi>، بتستخدم <bdi dir=\"ltr\">linear regression</bdi>، ودي <bdi dir=\"ltr\">mathematical programming</bdi>.",
+    "items": [
+      {
+        "i": 26,
+        "t": [
+          "سؤال طويل"
+        ]
+      },
+      {
+        "i": 27,
+        "t": [
+          "سؤال طويل",
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 28,
+        "t": []
+      },
+      {
+        "i": 29,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Linear regression technique",
+    "note": "<bdi dir=\"ltr\">linear regression</bdi> = <bdi dir=\"ltr\">mathematical programming tools</bdi>.",
+    "items": [
+      {
+        "i": 30,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Optimization techniques",
+    "note": "بتدوّر على قيم تقلل أو تكبّر دالة معينة.",
+    "items": [
+      {
+        "i": 31,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "linear programming situation",
+    "note": "الـ<bdi dir=\"ltr\">LP</bdi> = ستة عناصر (<bdi dir=\"ltr\">six)</bdi>.",
+    "items": [
+      {
+        "i": 32,
+        "t": [
+          "سؤال طويل",
+          "اختيارات قصيرة",
+          "تريك"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "first element",
+    "note": "أول عنصر دايمًا <bdi dir=\"ltr\">decision variables</bdi>.",
+    "items": [
+      {
+        "i": 33,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Decision variables",
+    "note": "القيم اللي بنحاول نلاقيها بتطبيق الموديل.",
+    "items": [
+      {
+        "i": 34,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "objective function",
+    "note": "تعبير رياضي لعلاقة خطية بين الهدف والمتغيرات، ومعاملاته = معدل تغيّر قيمته.",
+    "items": [
+      {
+        "i": 35,
+        "t": []
+      },
+      {
+        "i": 36,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Constraints",
+    "note": "متباينات خطية بتعكس إن الموارد محدودة.",
+    "items": [
+      {
+        "i": 37,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "I/O Coefficients",
+    "note": "معاملات القيود = معدل استخدام أو استهلاك المورد.",
+    "items": [
+      {
+        "i": 38,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Capacities",
+    "note": "<bdi dir=\"ltr\">capacities</bdi> = الحد الأدنى من الموارد (تريك: مش الأقصى).",
+    "items": [
+      {
+        "i": 39,
+        "t": [
+          "تريك"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "model-driven",
+    "note": "تعريفها: بتستخدم موديلات لدعم القرار، مش <bdi dir=\"ltr\">data intensive</bdi>، البارامترات من متخذ القرار، الحل الأمثل بقيود وقت وموارد، بتحتاج خبرة، ليها هدف واضح، ومبتاخدش القرار النهائي — بتطلع بدايل.",
+    "items": [
+      {
+        "i": 40,
+        "t": []
+      },
+      {
+        "i": 45,
+        "t": [
+          "تريك"
+        ]
+      },
+      {
+        "i": 46,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 47,
+        "t": []
+      },
+      {
+        "i": 49,
+        "t": []
+      },
+      {
+        "i": 53,
+        "t": []
+      },
+      {
+        "i": 55,
+        "t": [
+          "تريك"
+        ]
+      },
+      {
+        "i": 56,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "MDSS",
+    "note": "بناؤها محتاج فهم <bdi dir=\"ltr\">modeling tools</bdi> وخبرة، مديرين + محللين، بتعمل <bdi dir=\"ltr\">sensitivity/what-if</bdi>، وأهم خطوة اختيار الموديل.",
+    "items": [
+      {
+        "i": 48,
+        "t": []
+      },
+      {
+        "i": 50,
+        "t": []
+      },
+      {
+        "i": 54,
+        "t": []
+      },
+      {
+        "i": 57,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "may employ",
+    "note": "ممكن موديل واحد أو أكتر.",
+    "items": [
+      {
+        "i": 42,
+        "t": [
+          "تريك"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Simple models",
+    "note": "الموديل البسيط = وظائف أساسية بس.",
+    "items": [
+      {
+        "i": 43,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Combining two or more models",
+    "note": "تجميع موديلين أو أكتر = تحليل بيانات معقدة.",
+    "items": [
+      {
+        "i": 44,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "example of a model",
+    "note": "كل الموديلات (<bdi dir=\"ltr\">statistical / financial / mathematical)</bdi> أمثلة → <bdi dir=\"ltr\">All of the above</bdi>.",
+    "items": [
+      {
+        "i": 41,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "decision-making situation",
+    "note": "كل المواقف دي مدعومة → <bdi dir=\"ltr\">All of the above</bdi>.",
+    "items": [
+      {
+        "i": 51,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "NOT mentioned",
+    "note": "اللي مش من تطبيقات <bdi dir=\"ltr\">MDSS</bdi> هو <bdi dir=\"ltr\">social networking</bdi>.",
+    "items": [
+      {
+        "i": 52,
+        "t": [
+          "اختيارات قصيرة",
+          "فيه No",
+          "تريك"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Modeling",
+    "note": "الـ<bdi dir=\"ltr\">modeling</bdi> بيبدأ بـ<bdi dir=\"ltr\">problem identification</bdi>.",
+    "items": [
+      {
+        "i": 58,
+        "t": []
+      },
+      {
+        "i": 59,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Model validation",
+    "note": "التحقق = مقارنة مخرجات الموديل بالسلوك الفعلي للحدث.",
+    "items": [
+      {
+        "i": 60,
+        "t": []
+      },
+      {
+        "i": 61,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Assumptions",
+    "note": "افتراضات = توقعات أو تخمينات، مهمة في تعريف المشكلة ومواجهة عدم التأكد، وبتتختبر بـ<bdi dir=\"ltr\">sensitivity/what-if</bdi>.",
+    "items": [
+      {
+        "i": 62,
+        "t": []
+      },
+      {
+        "i": 63,
+        "t": []
+      },
+      {
+        "i": 64,
+        "t": []
+      }
+    ]
+  },
+  {
+    "kw": "Static analysis",
+    "note": "ستاتيك = صورة واحدة للموقف، والموقف ثابت.",
+    "items": [
+      {
+        "i": 65,
+        "t": []
+      },
+      {
+        "i": 66,
+        "t": [
+          "اختيارات قصيرة"
+        ]
+      }
+    ]
+  },
+  {
+    "kw": "Dynamic analysis",
+    "note": "ديناميك = بيتغير مع الوقت، التغيير من <bdi dir=\"ltr\">cost / rules / time</bdi>، والاختبار <bdi dir=\"ltr\">real-time</bdi>.",
+    "items": [
+      {
+        "i": 67,
+        "t": [
+          "اختيارات قصيرة",
+          "تريك"
+        ]
+      },
+      {
+        "i": 68,
+        "t": [
+          "سؤال طويل",
+          "اختيارات قصيرة"
+        ]
+      },
+      {
+        "i": 69,
+        "t": []
+      }
+    ]
+  }
+];
 
       // State
       let score = parseInt(sessionStorage.getItem("quiz_score_v3")) || 0;
@@ -1912,8 +2599,8 @@
       // ================= Rendering: lazy, per-card =================
       const LABELS = ["أ", "ب", "ج", "د"];
       const CHUNK = 6;
-      const mounted = { mcq: 0, tf: 0, essay: 0 };
-      const lists = { mcq: mcqData, tf: tfData, essay: essayData, review: [] };
+      const mounted = { mcq: 0, tf: 0, essay: 0, fp: 0 };
+      const lists = { mcq: mcqData, tf: tfData, essay: essayData, fp: fpData, review: [] };
       let essayAllOpen = false;
       let observer = null;
 
@@ -1931,6 +2618,21 @@
           .replace(/</g, "&lt;")
           .replace(/>/g, "&gt;")
           .replace(/"/g, "&quot;");
+      }
+
+      function hl(text, kw) {
+        var t = esc(text);
+        if (!kw) return t;
+        var k = esc(kw);
+        var i = t.toLowerCase().indexOf(k.toLowerCase());
+        if (i < 0) return t;
+        return (
+          t.slice(0, i) +
+          '<mark class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-0.5 rounded font-extrabold">' +
+          t.slice(i, i + k.length) +
+          "</mark>" +
+          t.slice(i + k.length)
+        );
       }
 
       function hintBlock(qId, hint) {
@@ -2125,7 +2827,7 @@
           (idx + 1) +
           "</span> " +
           '<span class="math-text">' +
-          q.q +
+          hl(q.q, q.kw) +
           "</span></h3>" +
           '<div class="flex items-center gap-2 shrink-0">' +
           '<button onclick="toggleHint(\'' +
@@ -2152,20 +2854,49 @@
         var qId = "essay_" + idx;
         var state = answersState[qId];
         var open = !!state || essayAllOpen;
+        var pts = q.p || [];
 
         var answer = "";
         if (open) {
+          var ptsHtml = pts
+            .map(function (t, i) {
+              return (
+                '<li class="flex items-start gap-2">' +
+                '<span class="shrink-0 w-5 h-5 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-[11px] font-extrabold flex items-center justify-center mt-0.5">' +
+                (i + 1) +
+                "</span>" +
+                '<span class="math-text text-sm sm:text-base leading-relaxed">' +
+                t +
+                "</span></li>"
+              );
+            })
+            .join("");
+
           answer =
             '<div id="sol-' +
             qId +
             '" class="p-4 sm:p-5 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700 rounded-xl mt-4">' +
-            '<h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-3 border-b border-slate-200 dark:border-slate-700 pb-2">الإجابة</h4>' +
-            '<div class="answer-box essay-text text-slate-800 dark:text-slate-200 text-sm sm:text-base leading-loose text-right" dir="rtl">' +
+            '<h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-3 border-b border-slate-200 dark:border-slate-700 pb-2">الإجابة المختصرة — ' +
+            pts.length +
+            " نقط</h4>" +
+            '<ul class="space-y-2 text-slate-800 dark:text-slate-200" dir="ltr">' +
+            ptsHtml +
+            "</ul>" +
+            '<button onclick="toggleFull(\'' +
+            qId +
+            "')\" class=\"mt-4 text-[11px] sm:text-xs font-bold text-slate-500 dark:text-slate-400 underline hover:text-blue-600 dark:hover:text-blue-400\">الإجابة الكاملة زي البنك</button>" +
+            '<div id="full-' +
+            qId +
+            '" class="hidden mt-3 pt-3 border-t border-slate-200 dark:border-slate-700">' +
+            '<div class="answer-box essay-text text-slate-700 dark:text-slate-300 text-xs sm:text-sm leading-loose text-right" dir="rtl">' +
             q.s +
             "</div>" +
             (q.sar
-              ? '<div id="transans-' + qId + '" class="hidden mt-3 p-3 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700/50 rounded-xl text-xs sm:text-sm leading-loose text-emerald-900 dark:text-emerald-200"><span class="font-bold">ترجمة الإجابة: </span>' + q.sar + '</div>'
+              ? '<div class="mt-2 text-xs sm:text-sm leading-loose text-emerald-900 dark:text-emerald-200 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700/50 rounded-lg p-3 text-right" dir="rtl"><span class="font-bold">بالعربي: </span>' +
+                q.sar +
+                "</div>"
               : "") +
+            "</div>" +
             (q.exp
               ? '<div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-700"><h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-2">الشرح</h4><div class="answer-box essay-text text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-loose text-right" dir="rtl">' +
                 q.exp +
@@ -2185,7 +2916,9 @@
           '<span class="math-text">' +
           q.q +
           "</span></h3>" +
-          '<div class="flex justify-end mb-3">' + transBtn(qId) + "</div>" +
+          '<div class="flex justify-end mb-3">' +
+          transBtn(qId) +
+          "</div>" +
           transBlock(qId, q.ar) +
           (open
             ? ""
@@ -2197,9 +2930,59 @@
         );
       }
 
+      function toggleFull(qId) {
+        var el = document.getElementById("full-" + qId);
+        if (el) el.classList.toggle("hidden");
+      }
+
+      // ---------- Fingerprint (البصمة) card ----------
+      function tagBadge(t) {
+        var tone =
+          t === "تريك"
+            ? "bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-800"
+            : "bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600";
+        return '<span class="text-[10px] sm:text-[11px] px-2 py-0.5 rounded-full border font-bold whitespace-nowrap ' + tone + '">' + t + "</span>";
+      }
+
+      function cardFP(idx) {
+        var L = fpData[idx];
+        var rows = L.items.map(function (it) {
+          var q = mcqData[it.i];
+          var tags = (it.t || []).map(tagBadge).join("");
+          return (
+            '<div class="pt-4 first:pt-0 mt-4 first:mt-0 border-t first:border-t-0 border-slate-100 dark:border-slate-700">' +
+            '<div class="flex flex-wrap items-center gap-1.5 mb-2">' +
+            '<span class="text-white bg-blue-500 dark:bg-blue-600 px-2 py-0.5 rounded text-[11px] font-extrabold">' + (it.i + 1) + "</span>" +
+            tags +
+            "</div>" +
+            '<p class="text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 leading-loose mb-2">' +
+            '<span class="math-text">' + hl(q.q, L.kw) + "</span></p>" +
+            '<p class="text-sm sm:text-base text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700/50 rounded-lg px-3 py-2 leading-relaxed">' +
+            '<span class="font-extrabold">الإجابة: </span><span class="font-extrabold">(' + (LABELS[q.a] || "") + ")</span> " +
+            '<span class="math-text">' + esc(q.o[q.a]) + "</span></p>" +
+            "</div>"
+          );
+        }).join("");
+
+        return (
+          '<div id="card-fp_' + idx + '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-4 sm:p-6 border border-slate-200 dark:border-slate-700 border-r-4 border-r-amber-400">' +
+          '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+          '<span class="bg-amber-500 dark:bg-amber-600 text-white px-2 py-0.5 rounded text-[11px] font-extrabold">ليست ' + (idx + 1) + "</span>" +
+          '<span class="bg-yellow-200 dark:bg-yellow-500/40 text-slate-900 dark:text-yellow-100 px-2 py-0.5 rounded text-xs sm:text-sm font-extrabold">' + esc(L.kw) + "</span>" +
+          '<span class="text-[11px] text-slate-400 dark:text-slate-500">' + L.items.length + " سؤال</span>" +
+          "</div>" +
+          (L.note
+            ? '<p class="text-xs sm:text-sm text-amber-900 dark:text-amber-200 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700/50 rounded-xl p-2.5 mb-3 leading-relaxed">🎯 ' + L.note + "</p>"
+            : "") +
+          rows +
+          "</div>"
+        );
+      }
+
       function cardFor(tab, idx) {
         if (tab === "mcq") return cardMCQ(idx);
         if (tab === "tf") return cardTF(idx);
+        if (tab === "fp") return cardFP(idx);
         return cardEssay(idx);
       }
 
@@ -2344,6 +3127,7 @@
         set("tab-mcq", mcqData.length);
         set("tab-tf", tfData.length);
         set("tab-essay", essayData.length);
+        set("tab-fp", fpData.length);
       }
 
       document.addEventListener("DOMContentLoaded", function () {
