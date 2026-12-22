@@ -212,28 +212,28 @@
         <button
           onclick="switchTab('mcq')"
           id="tab-mcq"
-          class="tab-btn active flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+          class="tab-btn active flex-1 px-1.5 sm:px-4 py-2.5 sm:py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-[11px] sm:text-base outline-none border-b-3 border-transparent"
         >
           اختياري (70)
         </button>
         <button
           onclick="switchTab('tf')"
           id="tab-tf"
-          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+          class="tab-btn flex-1 px-1.5 sm:px-4 py-2.5 sm:py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-[11px] sm:text-base outline-none border-b-3 border-transparent"
         >
           صح وخطأ (13)
         </button>
         <button
           onclick="switchTab('essay')"
           id="tab-essay"
-          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+          class="tab-btn flex-1 px-1.5 sm:px-4 py-2.5 sm:py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-[11px] sm:text-base outline-none border-b-3 border-transparent"
         >
           مقالي (10)
         </button>
         <button
           onclick="switchTab('fp')"
           id="tab-fp"
-          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+          class="tab-btn flex-1 px-1.5 sm:px-4 py-2.5 sm:py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-[11px] sm:text-base outline-none border-b-3 border-transparent"
         >
           البصمة (0)
         </button>
@@ -2886,15 +2886,15 @@
           '<div id="card-' +
           qId +
           '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-4 sm:p-6 border border-slate-200 dark:border-slate-700">' +
-          '<div class="flex justify-between items-start mb-4 sm:mb-5 gap-3">' +
-          '<h3 class="text-sm sm:text-lg font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
+          '<div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-5 gap-2 sm:gap-3">' +
+          '<h3 class="w-full min-w-0 text-sm sm:text-lg font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
           '<span class="text-white bg-blue-500 dark:bg-blue-600 px-2.5 py-0.5 rounded-lg ml-2 text-xs sm:text-sm">' +
           (idx + 1) +
           "</span> " +
           '<span class="math-text">' +
           q.q +
           "</span></h3>" +
-          '<div class="flex items-center gap-2 shrink-0">' +
+          '<div class="flex items-center gap-2 shrink-0 justify-start">' +
           '<button onclick="toggleHint(\'' +
           qId +
           "')\" class=\"" +
@@ -2959,15 +2959,15 @@
           '<div id="card-' +
           qId +
           '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-4 sm:p-6 border border-slate-200 dark:border-slate-700">' +
-          '<div class="flex justify-between items-start mb-4 gap-3">' +
-          '<h3 class="text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
+          '<div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4 gap-2 sm:gap-3">' +
+          '<h3 class="w-full min-w-0 text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
           '<span class="text-white bg-green-500 dark:bg-green-600 px-2 py-0.5 rounded ml-2 text-xs">' +
           (idx + 1) +
           "</span> " +
           '<span class="math-text">' +
           hl(q.q, q.kw) +
           "</span></h3>" +
-          '<div class="flex items-center gap-2 shrink-0">' +
+          '<div class="flex items-center gap-2 shrink-0 justify-start">' +
           '<button onclick="toggleHint(\'' +
           qId +
           "')\" class=\"" +
